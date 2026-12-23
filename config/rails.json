@@ -1,0 +1,23 @@
+{
+  "chainId": 4663,
+  "chainName": "Robinhood Chain",
+  "nativeCurrency": { "name": "Ether", "symbol": "ETH", "decimals": 18 },
+  "rpc": ["https://rpc.mainnet.chain.robinhood.com"],
+  "walletRpc": "https://rpc.mainnet.chain.robinhood.com",
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "reward": { "symbol": "ETH", "decimals": 18 },
+  "grid": { "columns": 8, "rows": 6, "firstSquare": 1 },
+  "contracts": {
+    "sliceClaim": "0xbdfda35a9ad5d5187aa42ac162faa332f390fe39",
+    "answerEscrow": "0xca2402fc4c50b1617d8d70c2cc495945ea5e2723"
+  },
+  "actions": {
+    "openJob": "server",
+    "closeJob": "server",
+    "claimSquare": "server",
+    "payWriter": { "to": "writer", "value": "reward" }
+  },
+  "reads": {
+    "receiptCount": "receiptCount()"
+  }
+}
