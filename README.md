@@ -1,6 +1,5 @@
 # OSTVELLE
 
-Official contract (Robinhood Chain): 0x2b4f4b0519c773f66a70c793175fd4691999445a — ticker $OSTVE
 
 **Give the picture its line.**
 
